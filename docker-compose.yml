@@ -1,0 +1,16 @@
+services:
+  minicrm-api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: minicrm-api
+    ports:
+      - "8001:8000"
+    environment:
+      CRM_DB_PATH: /data/minicrm.sqlite3
+    volumes:
+      - ./:/app
+      - ./data:/data
+    working_dir: /app
+    restart: unless-stopped
+

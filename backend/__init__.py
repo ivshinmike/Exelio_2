@@ -1,0 +1,2 @@
+"""miniCRM backend package."""
+

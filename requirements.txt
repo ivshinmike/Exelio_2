@@ -1,0 +1,12 @@
+# Google Drive / Sheets (service account + OAuth)
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# miniCRM backend
+fastapi
+uvicorn
+pydantic
+requests
+watchdog

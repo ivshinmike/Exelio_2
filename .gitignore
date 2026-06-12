@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+exel-factory-7a043ffb9032.json
+client_secret_*.json
+token_*.json
+service_account*.json
+exel-factory-*.json
+google_gui_settings.txt

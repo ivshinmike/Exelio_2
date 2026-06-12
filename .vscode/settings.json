@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "d:\\Exelio_2\\venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "code-runner.executorMap": {
+    "python": "\"d:\\Exelio_2\\venv\\Scripts\\python.exe\" -u \"$fullFileName\""
+  },
+  "code-runner.executorMapByFileExtension": {
+    ".py": "\"d:\\Exelio_2\\venv\\Scripts\\python.exe\" -u \"$fullFileName\""
+  }
+}
